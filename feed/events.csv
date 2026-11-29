@@ -1,14 +1,108 @@
 # eventmap 1
-# generated=2026-11-29T03:46:11Z provider=ff rows=11
+# generated=2026-11-29T12:49:20Z provider=ff rows=105
 epoch|cur|impact|title|actual|forecast|previous|source
-1795765500|EUR|low|French Consumer Spending m/m||0.1%|-0.5%|ff
-1795765500|EUR|low|French Final Private Payrolls q/q||-0.1%|-0.1%|ff
-1795765500|EUR|low|French Prelim CPI m/m||-0.2%|0.4%|ff
-1795765500|EUR|low|French Prelim GDP q/q||-0.1%|-0.1%|ff
-1795766400|EUR|low|Spanish Flash CPI y/y||4.7%|4.9%|ff
-1795769700|EUR|low|German Unemployment Change||5K|4K|ff
-1795773900|EUR|low|Italian 10-y Bond Auction|||4.49/1.6|ff
-1795783200|EUR|low|German Buba President Nagel Speaks||||ff
-1795786200|CAD|low|Current Account||9.5B|8.8B|ff
-1795786200|USD|low|Goods Trade Balance||-135.9B|-134.9B|ff
-1795786200|USD|low|Prelim Wholesale Inventories m/m||0.5%|0.6%|ff
+1795947300|GLB|medium|OPEC-JMMC Meetings||||ff
+1795950900|GLB|medium|OPEC Meetings||||ff
+1795996200|JPY|low|Prelim Industrial Production m/m||2.0%|2.2%|ff
+1795996200|JPY|low|Retail Sales y/y||2.7%|2.3%|ff
+1795996800|AUD|low|MI Inflation Gauge m/m|||0.5%|ff
+1795996800|NZD|low|ANZ Business Confidence|||52.5|ff
+1795998600|AUD|low|Company Operating Profits q/q||1.4%|1.8%|ff
+1795998600|AUD|low|Household Spending m/m||0.3%|0.6%|ff
+1795998600|AUD|low|Private Sector Credit m/m||0.5%|0.6%|ff
+1796000700|JPY|high|BOJ Gov Ueda Speaks||||ff
+1796002200|CNY|low|Manufacturing PMI||49.4|49.3|ff
+1796002200|CNY|low|Non-Manufacturing PMI||49.6|49.7|ff
+1796014800|JPY|low|Housing Starts y/y||-6.8%|-2.7%|ff
+1796022000|EUR|low|German Import Prices m/m||1.3%|2.1%|ff
+1796022000|EUR|low|German Retail Sales m/m||1.5%|-2.0%|ff
+1796023740|EUR|medium|German Prelim CPI m/m||-0.3%|-0.2%|ff
+1796025600|CHF|low|GDP q/q||0.2%|1.9%|ff
+1796025600|CHF|low|KOF Economic Barometer||107.9|107.6|ff
+1796031000|GBP|low|M4 Money Supply m/m||0.2%|0.1%|ff
+1796031000|GBP|low|Mortgage Approvals||53K|53K|ff
+1796031000|GBP|low|Net Lending to Individuals m/m||5.6B|5.8B|ff
+1796032800|EUR|low|Italian Prelim CPI m/m||-0.2%|0.9%|ff
+1796045400|CAD|high|GDP m/m||-0.1%|0.0%|ff
+1796049000|EUR|medium|ECB President Lagarde Speaks||||ff
+1796049900|USD|low|Chicago PMI||54.2|55.3|ff
+1796056200|EUR|medium|ECB President Lagarde Speaks||||ff
+1796081400|JPY|low|Unemployment Rate||2.4%|2.4%|ff
+1796082600|JPY|low|Capital Spending q/y||4.3%|1.6%|ff
+1796083260|GBP|low|BRC Shop Price Index y/y||2.4%|2.1%|ff
+1796085000|AUD|low|Building Approvals m/m||-3.7%|5.1%|ff
+1796085000|AUD|low|Current Account||-25.2B|-27.2B|ff
+1796085000|JPY|low|Final Manufacturing PMI||53.7|53.7|ff
+1796089500|CNY|low|RatingDog Manufacturing PMI||51.5|52.0|ff
+1796103000|AUD|low|Commodity Prices y/y|||12.5%|ff
+1796108400|GBP|low|Nationwide HPI m/m||-0.2%|0.0%|ff
+1796110200|CHF|low|Retail Sales y/y||1.3%|1.6%|ff
+1796112900|AUD|high|RBA Gov Bullock Speaks||||ff
+1796112900|EUR|low|Spanish Manufacturing PMI||52.5|52.2|ff
+1796113800|CHF|low|Manufacturing PMI||56.4|56.7|ff
+1796114700|EUR|low|Italian Manufacturing PMI||49.9|49.4|ff
+1796115000|EUR|low|French Final Manufacturing PMI||48.0|47.9|ff
+1796115300|EUR|low|German Final Manufacturing PMI||55.0|55.0|ff
+1796115300|GBP|low|MPC Member Pill Speaks||||ff
+1796115600|EUR|low|Final Manufacturing PMI||52.9|52.9|ff
+1796117400|GBP|low|Final Manufacturing PMI||52.7|52.7|ff
+1796119200|EUR|medium|Core CPI Flash Estimate y/y||2.6%|2.5%|ff
+1796119200|EUR|medium|CPI Flash Estimate y/y||3.8%|4.0%|ff
+1796129400|GBP|low|MPC Member Breeden Speaks||||ff
+1796135400|CAD|low|Manufacturing PMI|||49.6|ff
+1796136300|USD|low|Final Manufacturing PMI||54.5|54.5|ff
+1796137200|USD|medium|ISM Manufacturing PMI||55.2|55.5|ff
+1796137200|USD|medium|JOLTS Job Openings||7.49M|7.52M|ff
+1796137200|USD|low|Construction Spending m/m||0.8%|-1.9%|ff
+1796137200|USD|low|FOMC Member Bowman Speaks||||ff
+1796137200|USD|low|ISM Manufacturing Prices||71.1|75.2|ff
+1796137800|USD|low|RCM/TIPP Economic Optimism||49.3|48.5|ff
+1796138100|USD|low|Omdia Total Vehicle Sales||15.7M|15.5M|ff
+1796140200|NZD|low|GDT Price Index|||0.0%|ff
+1796160600|USD|low|API Weekly Statistical Bulletin||||ff
+1796161500|NZD|low|Building Consents m/m|||-7.9%|ff
+1796161500|NZD|low|Overseas Trade Index q/q||3.5%|-9.0%|ff
+1796169000|JPY|low|Monetary Base y/y||-11.2%|-13.6%|ff
+1796171400|AUD|high|GDP q/q||0.5%|0.4%|ff
+1796187600|JPY|low|Consumer Confidence||34.7|35.0|ff
+1796196600|CHF|high|CPI m/m||-0.3%|0.2%|ff
+1796197500|EUR|low|French Gov Budget Balance|||-159.2B|ff
+1796198400|EUR|low|Spanish Unemployment Change||-4.8K|43.1K|ff
+1796200800|EUR|medium|ECB President Lagarde Speaks||||ff
+1796202000|EUR|low|Italian Monthly Unemployment Rate||6.3%|6.3%|ff
+1796205600|EUR|low|Unemployment Rate||6.5%|6.5%|ff
+1796205900|GBP|low|MPC Member Mann Speaks||||ff
+1796217300|USD|low|ADP Non-Farm Employment Change||80K|86K|ff
+1796225400|USD|low|Crude Oil Inventories|||1.1M|ff
+1796256000|NZD|low|ANZ Commodity Prices m/m|||0.6%|ff
+1796257800|AUD|low|Goods Trade Balance||1.52B|2.83B|ff
+1796262300|CNY|low|RatingDog Services PMI||50.5|50.8|ff
+1796268900|JPY|low|10-y Bond Auction|||2.77/3.2|ff
+1796285700|EUR|low|Spanish Services PMI||56.0|57.2|ff
+1796287500|EUR|low|Italian Services PMI||51.6|52.0|ff
+1796287800|EUR|low|French Final Services PMI||46.6|46.6|ff
+1796288100|EUR|low|German Final Services PMI||54.0|54.0|ff
+1796288400|EUR|medium|ECB President Lagarde Speaks||||ff
+1796288400|EUR|low|Final Services PMI||51.2|51.2|ff
+1796290200|GBP|low|Final Services PMI||52.0|52.0|ff
+1796292000|EUR|low|PPI m/m||1.4%|2.5%|ff
+1796293080|EUR|low|French 10-y Bond Auction||||ff
+1796293800|USD|low|Challenger Job Cuts y/y|||-71.3%|ff
+1796304600|CAD|low|Labor Productivity q/q||1.1%|1.0%|ff
+1796304600|USD|low|Unemployment Claims||188K|189K|ff
+1796309100|USD|low|Final Services PMI||54.7|54.7|ff
+1796310000|USD|medium|ISM Services PMI||54.6|54.5|ff
+1796310000|USD|low|Factory Orders m/m||0.4%|1.8%|ff
+1796311800|USD|low|Natural Gas Storage|||-24B|ff
+1796370300|EUR|low|French Industrial Production m/m||0.3%|-0.5%|ff
+1796376600|GBP|low|Construction PMI||44.3|43.6|ff
+1796378400|EUR|low|Italian Retail Sales m/m||0.1%|0.1%|ff
+1796378400|EUR|low|Retail Sales m/m||0.4%|-0.7%|ff
+1796391000|CAD|high|Employment Change||20.3K|-4.7K|ff
+1796391000|CAD|high|Unemployment Rate||6.7%|6.7%|ff
+1796391000|USD|high|Average Hourly Earnings m/m||0.3%|0.4%|ff
+1796391000|USD|high|Non-Farm Employment Change||92K|165K|ff
+1796396400|CAD|low|Ivey PMI||57.5|58.3|ff
+1796396400|USD|medium|Prelim UoM Consumer Sentiment||53.1|51.0|ff
+1796396400|USD|medium|Prelim UoM Inflation Expectations|||4.3%|ff
+1796398200|EUR|low|German Buba President Nagel Speaks||||ff
