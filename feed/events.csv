@@ -1,7 +1,6 @@
 # eventmap 1
-# generated=2026-11-28T23:09:20Z provider=ff rows=12
+# generated=2026-11-29T03:46:11Z provider=ff rows=11
 epoch|cur|impact|title|actual|forecast|previous|source
-1795735800|JPY|medium|Tokyo Core CPI y/y||3.0%|2.6%|ff
 1795765500|EUR|low|French Consumer Spending m/m||0.1%|-0.5%|ff
 1795765500|EUR|low|French Final Private Payrolls q/q||-0.1%|-0.1%|ff
 1795765500|EUR|low|French Prelim CPI m/m||-0.2%|0.4%|ff
