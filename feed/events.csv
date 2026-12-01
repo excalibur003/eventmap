@@ -1,9 +1,6 @@
 # eventmap 1
-# generated=2026-12-01T03:23:21Z provider=ff rows=106
+# generated=2026-12-01T21:54:37Z provider=ff rows=103
 epoch|cur|impact|title|actual|forecast|previous|source
-1795947300|GLB|medium|OPEC-JMMC Meetings||||ff
-1795950900|GLB|medium|OPEC Meetings||||ff
-1795950900|EUR|medium|Spanish Parliamentary Election||||ff
 1795996200|JPY|low|Prelim Industrial Production m/m||2.0%|2.2%|ff
 1795996200|JPY|low|Retail Sales y/y||2.7%|2.3%|ff
 1795996800|AUD|low|MI Inflation Gauge m/m|||0.5%|ff
@@ -50,6 +47,7 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796119200|EUR|medium|Core CPI Flash Estimate y/y||2.6%|2.5%|ff
 1796119200|EUR|medium|CPI Flash Estimate y/y||3.8%|4.0%|ff
 1796129400|GBP|low|MPC Member Breeden Speaks||||ff
+1796134380|NZD|low|GDT Price Index|||0.0%|ff
 1796135400|CAD|low|Manufacturing PMI|||49.6|ff
 1796136300|USD|low|Final Manufacturing PMI||54.5|54.5|ff
 1796137200|USD|medium|ISM Manufacturing PMI||55.0|55.5|ff
@@ -57,9 +55,8 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796137200|USD|low|Construction Spending m/m||0.7%|-1.9%|ff
 1796137200|USD|low|FOMC Member Bowman Speaks||||ff
 1796137200|USD|low|ISM Manufacturing Prices||71.4|75.2|ff
-1796137800|USD|low|RCM/TIPP Economic Optimism||49.3|48.5|ff
+1796137320|USD|low|RCM/TIPP Economic Optimism||49.3|48.5|ff
 1796138100|USD|low|Omdia Total Vehicle Sales||15.8M|15.5M|ff
-1796140200|NZD|low|GDT Price Index|||0.0%|ff
 1796160600|USD|low|API Weekly Statistical Bulletin||||ff
 1796161500|NZD|low|Building Consents m/m|||-7.9%|ff
 1796161500|NZD|low|Overseas Trade Index q/q||3.1%|-9.0%|ff
@@ -74,7 +71,7 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796205600|EUR|low|Unemployment Rate||6.5%|6.5%|ff
 1796205900|GBP|low|MPC Member Mann Speaks||||ff
 1796217300|USD|low|ADP Non-Farm Employment Change||80K|86K|ff
-1796225400|USD|low|Crude Oil Inventories|||1.1M|ff
+1796225400|USD|low|Crude Oil Inventories||1.0M|1.1M|ff
 1796256000|NZD|low|ANZ Commodity Prices m/m|||0.6%|ff
 1796257800|AUD|low|Goods Trade Balance||1.55B|2.83B|ff
 1796262300|CNY|low|RatingDog Services PMI||50.7|50.8|ff
@@ -90,11 +87,11 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796293080|EUR|low|French 10-y Bond Auction||||ff
 1796293800|USD|low|Challenger Job Cuts y/y|||-71.3%|ff
 1796304600|CAD|low|Labor Productivity q/q||-0.3%|1.0%|ff
-1796304600|USD|low|Unemployment Claims||190K|189K|ff
-1796309100|USD|low|Final Services PMI||54.8|54.7|ff
+1796304600|USD|low|Unemployment Claims||192K|189K|ff
+1796309100|USD|low|Final Services PMI||54.7|54.7|ff
 1796310000|USD|medium|ISM Services PMI||54.6|54.5|ff
 1796310000|USD|low|Factory Orders m/m||0.4%|1.8%|ff
-1796311800|USD|low|Natural Gas Storage|||-24B|ff
+1796311800|USD|low|Natural Gas Storage||-21B|-24B|ff
 1796370300|EUR|low|French Industrial Production m/m||0.2%|-0.5%|ff
 1796376600|GBP|low|Construction PMI||44.2|43.6|ff
 1796378400|EUR|low|Italian Retail Sales m/m||0.1%|0.1%|ff
@@ -102,7 +99,7 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796391000|CAD|high|Employment Change||19.2K|-4.7K|ff
 1796391000|CAD|high|Unemployment Rate||6.7%|6.7%|ff
 1796391000|USD|high|Average Hourly Earnings m/m||0.3%|0.4%|ff
-1796391000|USD|high|Non-Farm Employment Change||94K|165K|ff
+1796391000|USD|high|Non-Farm Employment Change||92K|165K|ff
 1796394600|EUR|low|German Buba President Nagel Speaks||||ff
 1796396400|CAD|low|Ivey PMI||57.5|58.3|ff
 1796396400|USD|medium|Prelim UoM Consumer Sentiment||53.4|51.0|ff
