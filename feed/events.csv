@@ -1,30 +1,6 @@
 # eventmap 1
-# generated=2026-12-01T21:54:37Z provider=ff rows=103
+# generated=2026-12-02T17:09:03Z provider=ff rows=79
 epoch|cur|impact|title|actual|forecast|previous|source
-1795996200|JPY|low|Prelim Industrial Production m/m||2.0%|2.2%|ff
-1795996200|JPY|low|Retail Sales y/y||2.7%|2.3%|ff
-1795996800|AUD|low|MI Inflation Gauge m/m|||0.5%|ff
-1795996800|NZD|low|ANZ Business Confidence|||52.5|ff
-1795998600|AUD|low|Company Operating Profits q/q||1.4%|1.8%|ff
-1795998600|AUD|low|Household Spending m/m||0.3%|0.6%|ff
-1795998600|AUD|low|Private Sector Credit m/m||0.5%|0.6%|ff
-1796000700|JPY|high|BOJ Gov Ueda Speaks||||ff
-1796002200|CNY|low|Manufacturing PMI||49.4|49.3|ff
-1796002200|CNY|low|Non-Manufacturing PMI||49.6|49.7|ff
-1796014800|JPY|low|Housing Starts y/y||-6.8%|-2.7%|ff
-1796022000|EUR|low|German Import Prices m/m||1.3%|2.1%|ff
-1796022000|EUR|low|German Retail Sales m/m||1.5%|-2.0%|ff
-1796023740|EUR|medium|German Prelim CPI m/m||-0.3%|-0.2%|ff
-1796025600|CHF|low|GDP q/q||0.2%|1.9%|ff
-1796025600|CHF|low|KOF Economic Barometer||107.9|107.6|ff
-1796031000|GBP|low|M4 Money Supply m/m||0.2%|0.1%|ff
-1796031000|GBP|low|Mortgage Approvals||53K|53K|ff
-1796031120|GBP|low|Net Lending to Individuals m/m||5.6B|5.8B|ff
-1796032800|EUR|low|Italian Prelim CPI m/m||-0.2%|0.9%|ff
-1796045400|CAD|high|GDP m/m||-0.1%|0.0%|ff
-1796049000|EUR|medium|ECB President Lagarde Speaks||||ff
-1796049900|USD|low|Chicago PMI||54.2|55.3|ff
-1796056200|EUR|medium|ECB President Lagarde Speaks||||ff
 1796081400|JPY|low|Unemployment Rate||2.4%|2.4%|ff
 1796082600|JPY|low|Capital Spending q/y||4.2%|1.6%|ff
 1796083260|GBP|low|BRC Shop Price Index y/y||2.3%|2.1%|ff
