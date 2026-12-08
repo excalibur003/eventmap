@@ -1,5 +1,5 @@
 # eventmap 1
-# generated=2026-12-08T03:45:42Z provider=ff rows=103
+# generated=2026-12-08T15:02:04Z provider=ff rows=104
 epoch|cur|impact|title|actual|forecast|previous|source
 1796603340|AUD|low|ANZ Job Advertisements m/m|||2.2%|ff
 1796603400|AUD|low|ANZ Job Advertisements m/m|||4.1%|ff
@@ -35,13 +35,14 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796713200|EUR|low|German Industrial Production m/m||-0.1%|0.7%|ff
 1796713380|EUR|low|Italian Bank Holiday||||ff
 1796715900|EUR|low|French Trade Balance||-6.4B|-7.3B|ff
-1796725980|GBP|low|10-y Bond Auction|||5.27/3.4|ff
+1796724120|GBP|low|10-y Bond Auction|||5.27/3.4|ff
 1796727600|USD|low|NFIB Small Business Index||98.0|97.8|ff
-1796735700|USD|low|ADP Weekly Employment Change||||ff
-1796735760|USD|low|ADP Weekly Employment Change|||21.0K|ff
+1796735640|USD|low|ADP Weekly Employment Change|||21.0K|ff
+1796735700|USD|low|ADP Weekly Employment Change|||16.5K|ff
 1796736600|CAD|low|Trade Balance||4.9B|5.4B|ff
 1796736600|USD|low|Revised Nonfarm Productivity q/q||4.5%|3.6%|ff
 1796736600|USD|low|Revised Unit Labor Costs q/q||-1.4%|-0.7%|ff
+1796740200|USD|medium|Treasury Sec Bessent Speaks||||ff
 1796752860|USD|low|10-y Bond Auction|||5.02/2.5|ff
 1796765400|USD|low|API Weekly Statistical Bulletin||||ff
 1796773800|JPY|low|M2 Money Stock y/y||1.7%|1.7%|ff
