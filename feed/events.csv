@@ -1,8 +1,6 @@
 # eventmap 1
-# generated=2026-12-08T15:02:04Z provider=ff rows=104
+# generated=2026-12-09T01:18:59Z provider=ff rows=102
 epoch|cur|impact|title|actual|forecast|previous|source
-1796603340|AUD|low|ANZ Job Advertisements m/m|||2.2%|ff
-1796603400|AUD|low|ANZ Job Advertisements m/m|||4.1%|ff
 1796619600|JPY|low|Leading Indicators||117.0%|116.4%|ff
 1796626800|EUR|low|German Factory Orders m/m||0.9%|4.4%|ff
 1796627040|GBP|low|Lloyds HPI m/m||0.2%|-0.6%|ff
@@ -61,7 +59,7 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796828400|USD|low|Existing Home Sales||3.65B|3.75M|ff
 1796828400|USD|low|Final Wholesale Inventories m/m||0.8%|0.9%|ff
 1796830200|CAD|high|BOC Press Conference||||ff
-1796830200|USD|low|Crude Oil Inventories|||3.3M|ff
+1796830200|USD|low|Crude Oil Inventories||1.5M|3.3M|ff
 1796839200|EUR|low|German Buba President Nagel Speaks||||ff
 1796842800|USD|high|Federal Funds Rate||4.25%|4.00%|ff
 1796842800|USD|high|FOMC Economic Projections||||ff
@@ -83,7 +81,7 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796909400|USD|high|CPI m/m||-0.1%|0.4%|ff
 1796909400|USD|high|CPI y/y||3.7%|3.7%|ff
 1796909400|USD|low|Unemployment Claims||192K|181K|ff
-1796916600|USD|low|Natural Gas Storage|||-24B|ff
+1796916600|USD|low|Natural Gas Storage||-27B|-24B|ff
 1796925660|USD|low|30-y Bond Auction|||5.44/2.4|ff
 1796929200|USD|low|Federal Budget Balance||-264.7B|-404.1B|ff
 1796938200|NZD|low|BusinessNZ Manufacturing Index|||54.9|ff
