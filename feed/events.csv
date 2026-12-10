@@ -1,20 +1,6 @@
 # eventmap 1
-# generated=2026-12-10T03:52:09Z provider=ff rows=75
+# generated=2026-12-10T19:04:30Z provider=ff rows=61
 epoch|cur|impact|title|actual|forecast|previous|source
-1796704200|AUD|high|RBA Press Conference||||ff
-1796706000|JPY|low|Economy Watchers Sentiment||45.7|46.1|ff
-1796713200|EUR|low|German Industrial Production m/m||-0.1%|0.7%|ff
-1796713380|EUR|low|Italian Bank Holiday||||ff
-1796715900|EUR|low|French Trade Balance||-6.4B|-7.3B|ff
-1796724120|GBP|low|10-y Bond Auction|||5.27/3.4|ff
-1796727600|USD|low|NFIB Small Business Index||98.0|97.8|ff
-1796735640|USD|low|ADP Weekly Employment Change|||21.0K|ff
-1796735700|USD|low|ADP Weekly Employment Change|||16.5K|ff
-1796736600|CAD|low|Trade Balance||4.9B|5.4B|ff
-1796736600|USD|low|Revised Nonfarm Productivity q/q||4.5%|3.6%|ff
-1796736600|USD|low|Revised Unit Labor Costs q/q||-1.4%|-0.7%|ff
-1796740200|USD|medium|Treasury Sec Bessent Speaks||||ff
-1796752860|USD|low|10-y Bond Auction|||5.02/2.5|ff
 1796765400|USD|low|API Weekly Statistical Bulletin||||ff
 1796773800|JPY|low|M2 Money Stock y/y||1.7%|1.7%|ff
 1796778000|NZD|high|Official Cash Rate||3.00%|2.75%|ff
@@ -46,8 +32,6 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796891400|CHF|high|SNB Monetary Policy Assessment||||ff
 1796891400|CHF|high|SNB Policy Rate||0.00%|0.00%|ff
 1796893200|CHF|high|SNB Press Conference||||ff
-1796893380|CNY|low|M2 Money Supply y/y||7.1%|7.1%|ff
-1796893380|CNY|low|New Loans||220B|-100B|ff
 1796897700|EUR|low|Eurogroup Meetings||||ff
 1796909400|USD|high|Core CPI m/m||0.2%|0.3%|ff
 1796909400|USD|high|Core CPI y/y||2.9%|2.6%|ff
@@ -67,6 +51,8 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796972400|GBP|low|Manufacturing Production m/m||0.0%|0.7%|ff
 1796975100|EUR|low|French Final CPI m/m||-0.7%|-0.7%|ff
 1796979600|EUR|low|Italian Industrial Production m/m||-0.2%|1.2%|ff
+1796979780|CNY|low|M2 Money Supply y/y||7.1%|7.1%|ff
+1796979780|CNY|low|New Loans||220B|-100B|ff
 1796981400|GBP|low|Consumer Inflation Expectations|||3.2%|ff
 1796983200|EUR|low|Italian Quarterly Unemployment Rate||5.6%|5.6%|ff
 1796984100|EUR|low|ECOFIN Meetings||||ff
