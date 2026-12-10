@@ -1,22 +1,6 @@
 # eventmap 1
-# generated=2026-12-09T12:55:49Z provider=ff rows=91
+# generated=2026-12-10T03:52:09Z provider=ff rows=75
 epoch|cur|impact|title|actual|forecast|previous|source
-1796650200|EUR|high|ECB President-Designate Hernandez de Cos Speaks||||ff
-1796673600|USD|low|Consumer Credit m/m||12.6B|27.8B|ff
-1796679900|NZD|low|Manufacturing Sales q/q|||3.1%|ff
-1796686200|JPY|low|Average Cash Earnings y/y||3.8%|4.6%|ff
-1796686200|JPY|low|Household Spending y/y||-2.1%|-6.8%|ff
-1796687400|JPY|low|Bank Lending y/y||5.2%|5.2%|ff
-1796687400|JPY|low|Current Account||2.32T|1.82T|ff
-1796687400|JPY|low|Final GDP Price Index y/y||2.4%|2.4%|ff
-1796687400|JPY|low|Final GDP q/q||0.0%|0.0%|ff
-1796688060|GBP|low|BRC Retail Sales Monitor y/y||1.3%|1.1%|ff
-1796689800|AUD|low|NAB Business Confidence|||-15|ff
-1796697000|CNY|low|Trade Balance||810B|713B|ff
-1796697000|CNY|low|USD-Denominated Trade Balance||120.4B|105.3B|ff
-1796700600|AUD|high|Cash Rate||4.85%|4.85%|ff
-1796700600|AUD|high|RBA Rate Statement||||ff
-1796700900|JPY|low|30-y Bond Auction|||3.85/3.4|ff
 1796704200|AUD|high|RBA Press Conference||||ff
 1796706000|JPY|low|Economy Watchers Sentiment||45.7|46.1|ff
 1796713200|EUR|low|German Industrial Production m/m||-0.1%|0.7%|ff
@@ -45,7 +29,7 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796810400|GBP|low|MPC Member Breeden Speaks||||ff
 1796827500|CAD|high|BOC Rate Statement||||ff
 1796827500|CAD|high|Overnight Rate||2.75%|2.50%|ff
-1796828400|USD|low|Existing Home Sales||3.65B|3.75M|ff
+1796828400|USD|low|Existing Home Sales||3.65M|3.75M|ff
 1796828400|USD|low|Final Wholesale Inventories m/m||0.8%|0.9%|ff
 1796830200|CAD|high|BOC Press Conference||||ff
 1796830200|USD|low|Crude Oil Inventories||1.5M|3.3M|ff
