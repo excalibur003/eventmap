@@ -1,17 +1,6 @@
 # eventmap 1
-# generated=2026-12-10T19:04:30Z provider=ff rows=61
+# generated=2026-12-11T09:45:24Z provider=ff rows=48
 epoch|cur|impact|title|actual|forecast|previous|source
-1796765400|USD|low|API Weekly Statistical Bulletin||||ff
-1796773800|JPY|low|M2 Money Stock y/y||1.7%|1.7%|ff
-1796778000|NZD|high|Official Cash Rate||3.00%|2.75%|ff
-1796778000|NZD|high|RBNZ Monetary Policy Statement||||ff
-1796778000|NZD|high|RBNZ Rate Statement||||ff
-1796779800|CNY|low|CPI y/y||0.6%|0.7%|ff
-1796779800|CNY|low|PPI y/y||5.2%|5.7%|ff
-1796781600|NZD|high|RBNZ Press Conference||||ff
-1796796000|JPY|low|Prelim Machine Tool Orders y/y|||42.5%|ff
-1796799600|EUR|low|German Trade Balance||16.7B|15.6B|ff
-1796807400|EUR|medium|ECB President Lagarde Speaks||||ff
 1796810400|GBP|low|MPC Member Breeden Speaks||||ff
 1796827500|CAD|high|BOC Rate Statement||||ff
 1796827500|CAD|high|Overnight Rate||2.75%|2.50%|ff
@@ -40,9 +29,9 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796909400|USD|low|Unemployment Claims||192K|181K|ff
 1796916600|USD|low|Natural Gas Storage||-27B|-24B|ff
 1796925660|USD|low|30-y Bond Auction|||5.44/2.4|ff
-1796929200|USD|low|Federal Budget Balance||-264.7B|-404.1B|ff
+1796929080|USD|low|Federal Budget Balance||-264.7B|-404.1B|ff
+1796938200|AUD|low|Mid-Year Economic and Fiscal Outlook||||ff
 1796938200|NZD|low|BusinessNZ Manufacturing Index|||54.9|ff
-1796947380|AUD|low|Mid-Year Economic and Fiscal Outlook||||ff
 1796972400|GBP|high|GDP m/m||0.1%|0.2%|ff
 1796972400|GBP|low|Construction Output m/m||-0.3%|0.8%|ff
 1796972400|GBP|low|Goods Trade Balance||-21.0B|-22.3B|ff
@@ -51,8 +40,6 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1796972400|GBP|low|Manufacturing Production m/m||0.0%|0.7%|ff
 1796975100|EUR|low|French Final CPI m/m||-0.7%|-0.7%|ff
 1796979600|EUR|low|Italian Industrial Production m/m||-0.2%|1.2%|ff
-1796979780|CNY|low|M2 Money Supply y/y||7.1%|7.1%|ff
-1796979780|CNY|low|New Loans||220B|-100B|ff
 1796981400|GBP|low|Consumer Inflation Expectations|||3.2%|ff
 1796983200|EUR|low|Italian Quarterly Unemployment Rate||5.6%|5.6%|ff
 1796984100|EUR|low|ECOFIN Meetings||||ff
