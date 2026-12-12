@@ -1,17 +1,6 @@
 # eventmap 1
-# generated=2026-12-12T02:58:23Z provider=ff rows=32
+# generated=2026-12-12T17:47:22Z provider=ff rows=21
 epoch|cur|impact|title|actual|forecast|previous|source
-1796886000|EUR|low|German Final CPI m/m||-0.5%|-0.5%|ff
-1796891400|CHF|high|SNB Monetary Policy Assessment||||ff
-1796891400|CHF|high|SNB Policy Rate||0.00%|0.00%|ff
-1796893200|CHF|high|SNB Press Conference||||ff
-1796897700|EUR|low|Eurogroup Meetings||||ff
-1796909400|USD|high|Core CPI m/m||0.2%|0.3%|ff
-1796909400|USD|high|Core CPI y/y||2.9%|2.6%|ff
-1796909400|USD|high|CPI m/m||-0.1%|0.4%|ff
-1796909400|USD|high|CPI y/y||3.7%|3.7%|ff
-1796909400|USD|low|Unemployment Claims||192K|181K|ff
-1796916600|USD|low|Natural Gas Storage||-27B|-24B|ff
 1796925660|USD|low|30-y Bond Auction|||5.44/2.4|ff
 1796929080|USD|low|Federal Budget Balance||-264.7B|-404.1B|ff
 1796938200|AUD|low|Mid-Year Economic and Fiscal Outlook||||ff
