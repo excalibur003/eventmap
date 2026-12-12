@@ -1,22 +1,6 @@
 # eventmap 1
-# generated=2026-12-11T09:45:24Z provider=ff rows=48
+# generated=2026-12-12T02:58:23Z provider=ff rows=32
 epoch|cur|impact|title|actual|forecast|previous|source
-1796810400|GBP|low|MPC Member Breeden Speaks||||ff
-1796827500|CAD|high|BOC Rate Statement||||ff
-1796827500|CAD|high|Overnight Rate||2.75%|2.50%|ff
-1796828400|USD|low|Existing Home Sales||3.65M|3.75M|ff
-1796828400|USD|low|Final Wholesale Inventories m/m||0.8%|0.9%|ff
-1796830200|CAD|high|BOC Press Conference||||ff
-1796830200|USD|low|Crude Oil Inventories||1.5M|3.3M|ff
-1796839200|EUR|low|German Buba President Nagel Speaks||||ff
-1796842800|USD|high|Federal Funds Rate||4.25%|4.00%|ff
-1796842800|USD|high|FOMC Economic Projections||||ff
-1796842800|USD|high|FOMC Statement||||ff
-1796844600|USD|high|FOMC Press Conference||||ff
-1796852700|NZD|low|Visitor Arrivals m/m|||2.6%|ff
-1796860200|JPY|low|BSI Manufacturing Index||8.2|7.6|ff
-1796860200|JPY|low|PPI y/y||7.1%|7.1%|ff
-1796860860|GBP|low|RICS House Price Balance||-37%|-36%|ff
 1796886000|EUR|low|German Final CPI m/m||-0.5%|-0.5%|ff
 1796891400|CHF|high|SNB Monetary Policy Assessment||||ff
 1796891400|CHF|high|SNB Policy Rate||0.00%|0.00%|ff
