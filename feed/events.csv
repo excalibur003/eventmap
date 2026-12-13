@@ -1,5 +1,5 @@
 # eventmap 1
-# generated=2026-12-13T07:13:35Z provider=ff rows=132
+# generated=2026-12-13T22:53:20Z provider=ff rows=132
 epoch|cur|impact|title|actual|forecast|previous|source
 1797197400|NZD|low|BusinessNZ Services Index|||51.7|ff
 1797205800|JPY|low|Tankan Manufacturing Index||26|24|ff
