@@ -1,5 +1,5 @@
 # eventmap 1
-# generated=2026-12-14T10:22:17Z provider=ff rows=132
+# generated=2026-12-15T07:54:39Z provider=ff rows=131
 epoch|cur|impact|title|actual|forecast|previous|source
 1797197400|NZD|low|BusinessNZ Services Index|||51.7|ff
 1797205800|JPY|low|Tankan Manufacturing Index||26|24|ff
@@ -12,7 +12,6 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1797255000|CAD|high|CPI m/m||-0.4%|0.2%|ff
 1797255000|CAD|high|Median CPI y/y||2.1%|2.0%|ff
 1797255000|CAD|high|Trimmed CPI y/y||1.9%|1.8%|ff
-1797255000|CAD|medium|Common CPI y/y||2.6%|2.5%|ff
 1797255000|CAD|low|Core CPI m/m|||0.4%|ff
 1797255000|CAD|low|Manufacturing Sales m/m||2.0%|0.0%|ff
 1797255000|USD|low|FOMC Member Musalem Speaks||||ff
@@ -21,8 +20,8 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1797287400|AUD|low|RBA Assist Gov Kent Speaks||||ff
 1797291000|AUD|low|Westpac Consumer Sentiment|||-2.7%|ff
 1797298200|CNY|low|New Home Prices m/m|||-0.15%|ff
-1797300000|CNY|low|Fixed Asset Investment ytd/y||-8.3%|-8.1%|ff
-1797300000|CNY|low|Industrial Production y/y||4.9%|4.8%|ff
+1797300000|CNY|low|Fixed Asset Investment ytd/y||-8.4%|-8.1%|ff
+1797300000|CNY|low|Industrial Production y/y||5.0%|4.8%|ff
 1797300000|CNY|low|NBS Press Conference||||ff
 1797300000|CNY|low|Retail Sales y/y||0.8%|0.4%|ff
 1797300000|CNY|low|Unemployment Rate||5.1%|5.1%|ff
@@ -31,31 +30,31 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1797318000|GBP|medium|Average Earnings Index 3m/y||3.4%|3.6%|ff
 1797318000|GBP|low|Claimant Count Change||25.3K|33.2K|ff
 1797318000|GBP|low|HMRC Payrolls Change||-10K|-34K|ff
-1797319800|CHF|low|PPI m/m||0.8%|0.9%|ff
-1797328800|EUR|low|Industrial Production m/m||-0.3%|0.2%|ff
-1797328800|EUR|low|German ZEW Economic Sentiment||31.2|35.6|ff
-1797328800|EUR|low|ZEW Economic Sentiment||23.5|26.5|ff
+1797319800|CHF|low|PPI m/m||0.4%|0.9%|ff
+1797328800|EUR|low|Industrial Production m/m||-0.1%|0.2%|ff
+1797328800|EUR|low|German ZEW Economic Sentiment||31.5|35.6|ff
+1797328800|EUR|low|ZEW Economic Sentiment||23.3|26.5|ff
 1797336000|USD|low|FOMC Member Bowman Speaks||||ff
-1797340500|CAD|low|Housing Starts||245K|245K|ff
+1797340500|CAD|low|Housing Starts||248K|245K|ff
 1797340500|USD|low|ADP Weekly Employment Change|||9.0K|ff
-1797341400|CAD|low|Wholesale Sales m/m||-1.8%|0.7%|ff
+1797341400|CAD|low|Wholesale Sales m/m||-1.7%|0.7%|ff
 1797341400|USD|high|Core PPI m/m||0.2%|0.3%|ff
-1797341400|USD|high|PPI m/m||-0.2%|0.3%|ff
-1797341400|USD|low|Empire State Manufacturing Index||10.3|7.8|ff
+1797341400|USD|high|PPI m/m||-0.1%|0.3%|ff
+1797341400|USD|low|Empire State Manufacturing Index||10.4|7.8|ff
 1797346800|USD|low|FOMC Member Bowman Speaks||||ff
 1797349800|NZD|low|GDT Price Index|||-3.6%|ff
 1797351300|GLB|low|G20 Meetings||||ff
 1797358500|USD|low|FOMC Member Williams Speaks||||ff
 1797362400|CAD|medium|BOC Gov Macklem Speaks||||ff
 1797364800|NZD|low|Westpac Consumer Sentiment|||89.5|ff
-1797368400|USD|low|TIC Long-Term Purchases|||155.3B|ff
+1797368400|USD|low|TIC Long-Term Purchases||164.2B|155.3B|ff
 1797370200|USD|low|API Weekly Statistical Bulletin||||ff
-1797371100|NZD|low|Current Account||-9.30B|-1.67B|ff
+1797371100|NZD|low|Current Account||-9.14B|-1.67B|ff
 1797372000|AUD|low|Flash Manufacturing PMI|||48.7|ff
 1797372000|AUD|low|Flash Services PMI|||46.2|ff
 1797377400|AUD|low|MI Leading Index m/m|||0.0%|ff
 1797378600|JPY|low|Core Machinery Orders m/m||1.6%|-0.3%|ff
-1797378600|JPY|low|Trade Balance||-0.81T|-0.77T|ff
+1797378600|JPY|low|Trade Balance||-0.78T|-0.77T|ff
 1797381000|JPY|low|Flash Manufacturing PMI||53.5|53.7|ff
 1797395400|JPY|low|Tertiary Industry Activity m/m||0.7%|-0.5%|ff
 1797404400|GBP|high|CPI y/y||3.7%|3.6%|ff
@@ -63,31 +62,31 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1797404400|GBP|low|PPI Input m/m||-0.5%|2.2%|ff
 1797404400|GBP|low|PPI Output m/m||-0.1%|0.4%|ff
 1797404400|GBP|low|RPI y/y||4.5%|4.2%|ff
-1797408900|EUR|medium|French Flash Manufacturing PMI||48.0|47.9|ff
+1797408900|EUR|medium|French Flash Manufacturing PMI||47.9|47.9|ff
 1797408900|EUR|medium|French Flash Services PMI||48.1|46.6|ff
 1797409800|EUR|medium|German Flash Manufacturing PMI||54.8|55.0|ff
-1797409800|EUR|medium|German Flash Services PMI||54.7|54.0|ff
+1797409800|EUR|medium|German Flash Services PMI||54.6|54.0|ff
 1797411600|EUR|low|Flash Manufacturing PMI||52.9|52.9|ff
 1797411600|EUR|low|Flash Services PMI||51.6|51.2|ff
 1797413400|GBP|medium|Flash Manufacturing PMI||52.9|52.7|ff
 1797413400|GBP|medium|Flash Services PMI||53.0|52.0|ff
 1797413400|GBP|low|HPI y/y||1.0%|1.2%|ff
-1797415200|EUR|low|Italian Trade Balance||3.22B|2.08B|ff
+1797415200|EUR|low|Italian Trade Balance||2.87B|2.08B|ff
 1797415200|EUR|low|Trade Balance||-5.2B|-8.7B|ff
 1797427800|USD|high|Core Retail Sales m/m||-0.1%|0.6%|ff
 1797427800|USD|high|Retail Sales m/m||0.0%|0.2%|ff
 1797429600|CHF|low|SNB Quarterly Bulletin||||ff
 1797429600|USD|low|FOMC Member Bowman Speaks||||ff
-1797430500|USD|low|Capacity Utilization Rate||76.8%|76.4%|ff
+1797430500|USD|low|Capacity Utilization Rate||76.7%|76.4%|ff
 1797430500|USD|low|Industrial Production m/m||0.1%|-0.4%|ff
 1797432300|USD|low|Flash Manufacturing PMI||54.0|54.5|ff
 1797432300|USD|low|Flash Services PMI||54.4|54.7|ff
-1797433200|USD|low|Business Inventories m/m||0.6%|0.5%|ff
-1797433200|USD|low|NAHB Housing Market Index||25|25|ff
+1797433200|USD|low|Business Inventories m/m||0.7%|0.5%|ff
+1797433200|USD|low|NAHB Housing Market Index||26|25|ff
 1797435000|USD|low|Crude Oil Inventories|||2.4M|ff
 1797457500|NZD|high|GDP q/q||0.5%|0.2%|ff
 1797465600|AUD|low|MI Inflation Expectations|||5.3%|ff
-1797467400|AUD|high|Employment Change||20.5K|-43.5K|ff
+1797467400|AUD|high|Employment Change||23.0K|-43.5K|ff
 1797467400|AUD|high|Unemployment Rate||4.9%|4.9%|ff
 1797494400|CHF|low|SECO Economic Forecasts||||ff
 1797498000|EUR|low|German ifo Business Climate||90.7|90.6|ff
@@ -95,21 +94,21 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1797501600|EUR|low|Final CPI y/y||3.7%|3.7%|ff
 1797506100|EUR|medium|EU Economic Summit||||ff
 1797508800|GBP|high|Monetary Policy Summary||||ff
-1797508800|GBP|high|MPC Official Bank Rate Votes||6-0-3|9-0-0|ff
+1797508800|GBP|high|MPC Official Bank Rate Votes||5-0-4|9-0-0|ff
 1797508800|GBP|high|Official Bank Rate||4.25%|4.00%|ff
 1797513300|EUR|high|Main Refinancing Rate||2.90%|2.65%|ff
 1797513300|EUR|high|Monetary Policy Statement||||ff
-1797514200|CAD|low|Foreign Securities Purchases|||19.46B|ff
-1797514200|CAD|low|IPPI m/m||-0.2%|0.3%|ff
+1797514200|CAD|low|Foreign Securities Purchases||15.48B|19.46B|ff
+1797514200|CAD|low|IPPI m/m||-0.1%|0.3%|ff
 1797514200|CAD|low|NHPI m/m|||-0.2%|ff
-1797514200|CAD|low|RMPI m/m||-2.2%|-1.0%|ff
-1797514200|USD|medium|Philly Fed Manufacturing Index||11.8|6.3|ff
+1797514200|CAD|low|RMPI m/m||-2.3%|-1.0%|ff
+1797514200|USD|medium|Philly Fed Manufacturing Index||12.3|6.3|ff
 1797514200|USD|low|Building Permits||1.31M|1.30M|ff
 1797514200|USD|low|Housing Starts||1.26M|1.31M|ff
 1797514200|USD|low|Import Prices m/m||-0.4%|1.1%|ff
 1797514200|USD|low|Unemployment Claims||195K|193K|ff
 1797515100|EUR|high|ECB Press Conference||||ff
-1797519600|USD|low|Pending Home Sales m/m||1.0%|-4.7%|ff
+1797519600|USD|low|Pending Home Sales m/m||-0.1%|-4.7%|ff
 1797521400|USD|low|Natural Gas Storage|||-23B|ff
 1797534000|GBP|low|MPC Member Mann Speaks||||ff
 1797543900|NZD|low|FPI m/m|||-0.4%|ff
@@ -122,13 +121,13 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1797575400|JPY|high|BOJ Press Conference||||ff
 1797577200|EUR|low|German GfK Consumer Climate||-29.7|-30.2|ff
 1797577200|EUR|low|German PPI m/m||-0.1%|1.4%|ff
-1797577200|GBP|medium|Retail Sales m/m||-0.2%|0.7%|ff
+1797577200|GBP|medium|Retail Sales m/m||-0.3%|0.7%|ff
 1797584400|EUR|low|Current Account||10.2B|12.5B|ff
 1797591600|GBP|low|CBI Industrial Order Expectations||-13|-12|ff
 1797592500|EUR|medium|EU Economic Summit||||ff
 1797600600|CAD|low|Core Retail Sales m/m||-1.1%|1.0%|ff
-1797600600|CAD|low|Retail Sales m/m||-1.2%|0.8%|ff
-1797600600|USD|low|Current Account||-324B|-246B|ff
+1797600600|CAD|low|Retail Sales m/m||-1.4%|0.8%|ff
+1797600600|USD|low|Current Account||-327B|-246B|ff
 1797602400|EUR|low|Belgian NBB Business Climate||-14.1|-14.7|ff
 1797606000|USD|medium|Revised UoM Consumer Sentiment||55.8|55.7|ff
 1797606000|USD|medium|Revised UoM Inflation Expectations|||3.5%|ff
