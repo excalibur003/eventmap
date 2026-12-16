@@ -1,7 +1,6 @@
 # eventmap 1
-# generated=2026-12-16T14:48:39Z provider=ff rows=117
+# generated=2026-12-16T22:27:13Z provider=ff rows=116
 epoch|cur|impact|title|actual|forecast|previous|source
-1797264900|GLB|low|G20 Meetings||||ff
 1797287400|AUD|low|RBA Assist Gov Kent Speaks||||ff
 1797291000|AUD|low|Westpac Consumer Sentiment|||-2.7%|ff
 1797298200|CNY|low|New Home Prices m/m|||-0.15%|ff
