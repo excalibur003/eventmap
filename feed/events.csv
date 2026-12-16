@@ -1,17 +1,6 @@
 # eventmap 1
-# generated=2026-12-16T03:21:31Z provider=ff rows=128
+# generated=2026-12-16T14:48:39Z provider=ff rows=117
 epoch|cur|impact|title|actual|forecast|previous|source
-1797222600|JPY|low|Revised Industrial Production m/m||-1.6%|-1.6%|ff
-1797235200|CHF|low|SECO Consumer Climate||-40|-45|ff
-1797238920|CNY|low|M2 Money Supply y/y||7.1%|7.1%|ff
-1797238920|CNY|low|New Loans||220B|-100B|ff
-1797255000|CAD|high|CPI m/m||-0.4%|0.2%|ff
-1797255000|CAD|high|Median CPI y/y||2.1%|2.0%|ff
-1797255000|CAD|high|Trimmed CPI y/y||1.9%|1.8%|ff
-1797255000|CAD|low|Core CPI m/m|||0.4%|ff
-1797255000|CAD|low|Manufacturing Sales m/m||2.0%|0.0%|ff
-1797255000|USD|low|FOMC Member Musalem Speaks||||ff
-1797258600|GBP|low|CB Leading Index m/m|||-0.1%|ff
 1797264900|GLB|low|G20 Meetings||||ff
 1797287400|AUD|low|RBA Assist Gov Kent Speaks||||ff
 1797291000|AUD|low|Westpac Consumer Sentiment|||-2.7%|ff
@@ -82,10 +71,10 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1797435000|USD|low|Crude Oil Inventories||2.1M|2.4M|ff
 1797457500|NZD|high|GDP q/q||0.5%|0.2%|ff
 1797465600|AUD|low|MI Inflation Expectations|||5.3%|ff
-1797467400|AUD|high|Employment Change||23.0K|-43.5K|ff
+1797467400|AUD|high|Employment Change||21.5K|-43.5K|ff
 1797467400|AUD|high|Unemployment Rate||4.9%|4.9%|ff
 1797494400|CHF|low|SECO Economic Forecasts||||ff
-1797498000|EUR|low|German ifo Business Climate||90.7|90.6|ff
+1797498000|EUR|low|German ifo Business Climate||90.9|90.6|ff
 1797501600|EUR|low|Final Core CPI y/y||2.4%|2.4%|ff
 1797501600|EUR|low|Final CPI y/y||3.7%|3.7%|ff
 1797506100|EUR|medium|EU Economic Summit||||ff
