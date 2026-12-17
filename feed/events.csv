@@ -1,12 +1,6 @@
 # eventmap 1
-# generated=2026-12-17T02:45:02Z provider=ff rows=108
+# generated=2026-12-17T09:04:56Z provider=ff rows=102
 epoch|cur|impact|title|actual|forecast|previous|source
-1797318000|EUR|low|German WPI m/m||0.5%|0.4%|ff
-1797318000|GBP|high|Unemployment Rate||4.6%|4.6%|ff
-1797318000|GBP|medium|Average Earnings Index 3m/y||3.4%|3.6%|ff
-1797318000|GBP|low|Claimant Count Change||25.3K|33.2K|ff
-1797318000|GBP|low|HMRC Payrolls Change||-10K|-34K|ff
-1797319800|CHF|low|PPI m/m||0.4%|0.9%|ff
 1797328800|EUR|low|Industrial Production m/m||-0.1%|0.2%|ff
 1797328800|EUR|low|German ZEW Economic Sentiment||31.5|35.6|ff
 1797328800|EUR|low|ZEW Economic Sentiment||23.3|26.5|ff
