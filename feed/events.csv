@@ -1,10 +1,6 @@
 # eventmap 1
-# generated=2026-12-17T15:50:23Z provider=ff rows=89
+# generated=2026-12-17T20:10:47Z provider=ff rows=85
 epoch|cur|impact|title|actual|forecast|previous|source
-1797351300|GLB|low|G20 Meetings||||ff
-1797358500|USD|low|FOMC Member Williams Speaks||||ff
-1797362400|CAD|medium|BOC Gov Macklem Speaks||||ff
-1797364800|NZD|low|Westpac Consumer Sentiment|||89.5|ff
 1797368400|USD|low|TIC Long-Term Purchases||164.2B|155.3B|ff
 1797370200|USD|low|API Weekly Statistical Bulletin||||ff
 1797371100|NZD|low|Current Account||-9.14B|-1.67B|ff
