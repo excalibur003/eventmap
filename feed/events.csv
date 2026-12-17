@@ -1,18 +1,6 @@
 # eventmap 1
-# generated=2026-12-17T09:04:56Z provider=ff rows=102
+# generated=2026-12-17T15:50:23Z provider=ff rows=89
 epoch|cur|impact|title|actual|forecast|previous|source
-1797328800|EUR|low|Industrial Production m/m||-0.1%|0.2%|ff
-1797328800|EUR|low|German ZEW Economic Sentiment||31.5|35.6|ff
-1797328800|EUR|low|ZEW Economic Sentiment||23.3|26.5|ff
-1797336000|USD|low|FOMC Member Bowman Speaks||||ff
-1797340500|CAD|low|Housing Starts||248K|245K|ff
-1797340500|USD|low|ADP Weekly Employment Change|||9.0K|ff
-1797341400|CAD|low|Wholesale Sales m/m||-1.7%|0.7%|ff
-1797341400|USD|high|Core PPI m/m||0.2%|0.3%|ff
-1797341400|USD|high|PPI m/m||-0.1%|0.3%|ff
-1797341400|USD|low|Empire State Manufacturing Index||10.4|7.8|ff
-1797343980|NZD|low|GDT Price Index|||-3.6%|ff
-1797346800|USD|low|FOMC Member Bowman Speaks||||ff
 1797351300|GLB|low|G20 Meetings||||ff
 1797358500|USD|low|FOMC Member Williams Speaks||||ff
 1797362400|CAD|medium|BOC Gov Macklem Speaks||||ff
@@ -71,7 +59,6 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1797513300|EUR|high|Monetary Policy Statement||||ff
 1797514200|CAD|low|Foreign Securities Purchases||15.48B|19.46B|ff
 1797514200|CAD|low|IPPI m/m||-0.1%|0.3%|ff
-1797514200|CAD|low|NHPI m/m||-0.1%|-0.2%|ff
 1797514200|CAD|low|RMPI m/m||-2.3%|-1.0%|ff
 1797514200|USD|medium|Philly Fed Manufacturing Index||12.3|6.3|ff
 1797514200|USD|low|Building Permits||1.31M|1.30M|ff
