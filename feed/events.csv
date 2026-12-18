@@ -1,22 +1,6 @@
 # eventmap 1
-# generated=2026-12-18T09:00:04Z provider=ff rows=64
+# generated=2026-12-18T15:40:05Z provider=ff rows=48
 epoch|cur|impact|title|actual|forecast|previous|source
-1797413400|GBP|medium|Flash Manufacturing PMI||52.9|52.7|ff
-1797413400|GBP|medium|Flash Services PMI||53.0|52.0|ff
-1797413400|GBP|low|HPI y/y||1.0%|1.2%|ff
-1797415200|EUR|low|Italian Trade Balance||2.87B|2.08B|ff
-1797415200|EUR|low|Trade Balance||-5.2B|-8.7B|ff
-1797427800|USD|high|Core Retail Sales m/m||-0.1%|0.6%|ff
-1797427800|USD|high|Retail Sales m/m||0.0%|0.2%|ff
-1797429600|CHF|low|SNB Quarterly Bulletin||||ff
-1797429600|USD|low|FOMC Member Bowman Speaks||||ff
-1797430500|USD|low|Capacity Utilization Rate||76.7%|76.4%|ff
-1797430500|USD|low|Industrial Production m/m||0.1%|-0.4%|ff
-1797432300|USD|low|Flash Manufacturing PMI||54.0|54.5|ff
-1797432300|USD|low|Flash Services PMI||54.5|54.7|ff
-1797433200|USD|low|Business Inventories m/m||0.7%|0.5%|ff
-1797433200|USD|low|NAHB Housing Market Index||25|25|ff
-1797435000|USD|low|Crude Oil Inventories||2.1M|2.4M|ff
 1797457500|NZD|high|GDP q/q||0.5%|0.2%|ff
 1797465600|AUD|low|MI Inflation Expectations|||5.3%|ff
 1797467400|AUD|high|Employment Change||21.5K|-43.5K|ff
