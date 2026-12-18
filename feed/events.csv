@@ -1,18 +1,6 @@
 # eventmap 1
-# generated=2026-12-18T02:43:24Z provider=ff rows=76
+# generated=2026-12-18T09:00:04Z provider=ff rows=64
 epoch|cur|impact|title|actual|forecast|previous|source
-1797395400|JPY|low|Tertiary Industry Activity m/m||0.7%|-0.5%|ff
-1797404400|GBP|high|CPI y/y||3.7%|3.6%|ff
-1797404400|GBP|low|Core CPI y/y||2.9%|2.8%|ff
-1797404400|GBP|low|PPI Input m/m||-0.5%|2.2%|ff
-1797404400|GBP|low|PPI Output m/m||-0.1%|0.4%|ff
-1797404400|GBP|low|RPI y/y||4.5%|4.2%|ff
-1797408900|EUR|medium|French Flash Manufacturing PMI||47.9|47.9|ff
-1797408900|EUR|medium|French Flash Services PMI||48.1|46.6|ff
-1797409800|EUR|medium|German Flash Manufacturing PMI||54.8|55.0|ff
-1797409800|EUR|medium|German Flash Services PMI||54.6|54.0|ff
-1797411600|EUR|low|Flash Manufacturing PMI||52.9|52.9|ff
-1797411600|EUR|low|Flash Services PMI||51.6|51.2|ff
 1797413400|GBP|medium|Flash Manufacturing PMI||52.9|52.7|ff
 1797413400|GBP|medium|Flash Services PMI||53.0|52.0|ff
 1797413400|GBP|low|HPI y/y||1.0%|1.2%|ff
@@ -61,8 +49,8 @@ epoch|cur|impact|title|actual|forecast|previous|source
 1797550200|JPY|low|National Core CPI y/y||2.6%|2.2%|ff
 1797552000|NZD|low|ANZ Business Confidence|||57.0|ff
 1797552060|GBP|low|GfK Consumer Confidence||-21|-22|ff
-1797564600|JPY|high|BOJ Policy Rate||<1.50%|<1.25%|ff
-1797564600|JPY|high|Monetary Policy Statement||||ff
+1797562380|JPY|high|BOJ Policy Rate||<1.50%|<1.25%|ff
+1797562380|JPY|high|Monetary Policy Statement||||ff
 1797575400|JPY|high|BOJ Press Conference||||ff
 1797577200|EUR|low|German GfK Consumer Climate||-29.7|-30.2|ff
 1797577200|EUR|low|German PPI m/m||-0.1%|1.4%|ff
