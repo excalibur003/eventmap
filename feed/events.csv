@@ -1,10 +1,6 @@
 # eventmap 1
-# generated=2026-12-17T23:39:06Z provider=ff rows=80
+# generated=2026-12-18T02:43:24Z provider=ff rows=76
 epoch|cur|impact|title|actual|forecast|previous|source
-1797378600|JPY|low|Core Machinery Orders m/m||1.6%|-0.3%|ff
-1797378600|JPY|low|Trade Balance||-0.78T|-0.77T|ff
-1797379320|AUD|low|MI Leading Index m/m|||0.0%|ff
-1797381000|JPY|low|Flash Manufacturing PMI||53.5|53.7|ff
 1797395400|JPY|low|Tertiary Industry Activity m/m||0.7%|-0.5%|ff
 1797404400|GBP|high|CPI y/y||3.7%|3.6%|ff
 1797404400|GBP|low|Core CPI y/y||2.9%|2.8%|ff
