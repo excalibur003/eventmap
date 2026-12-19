@@ -1,8 +1,6 @@
 # eventmap 1
-# generated=2026-12-19T03:15:57Z provider=ff rows=44
+# generated=2026-12-19T09:18:57Z provider=ff rows=42
 epoch|cur|impact|title|actual|forecast|previous|source
-1797494400|CHF|low|SECO Economic Forecasts||||ff
-1797498000|EUR|low|German ifo Business Climate||90.9|90.6|ff
 1797501600|EUR|low|Final Core CPI y/y||2.4%|2.4%|ff
 1797501600|EUR|low|Final CPI y/y||3.7%|3.7%|ff
 1797506100|EUR|medium|EU Economic Summit||||ff
