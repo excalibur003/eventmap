@@ -1,9 +1,6 @@
 # eventmap 1
-# generated=2026-12-18T23:43:42Z provider=ff rows=47
+# generated=2026-12-19T03:15:57Z provider=ff rows=44
 epoch|cur|impact|title|actual|forecast|previous|source
-1797465600|AUD|low|MI Inflation Expectations|||5.3%|ff
-1797467400|AUD|high|Employment Change||21.5K|-43.5K|ff
-1797467400|AUD|high|Unemployment Rate||4.9%|4.9%|ff
 1797494400|CHF|low|SECO Economic Forecasts||||ff
 1797498000|EUR|low|German ifo Business Climate||90.9|90.6|ff
 1797501600|EUR|low|Final Core CPI y/y||2.4%|2.4%|ff
